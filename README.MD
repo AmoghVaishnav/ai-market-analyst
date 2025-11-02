@@ -2,6 +2,8 @@
 
 A production-ready RAG (Retrieval-Augmented Generation) system for analyzing market research documents with autonomous routing capabilities.
 
+Video Link: https://youtu.be/uIRzYsXtDE8
+
 ## 🎯 Features
 
 - **Autonomous Routing**: Agent automatically selects the appropriate tool (Q&A, Summarization, or Data Extraction) based on user queries
